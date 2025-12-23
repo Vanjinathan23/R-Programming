@@ -1,0 +1,6 @@
+n=c(1,2,3)
+c=c("A","B","C")
+l=c(TRUE,FALSE)
+n;typeof(n)
+c;typeof(c)
+l;typeof(l)

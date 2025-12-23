@@ -1,0 +1,3 @@
+letters[1:10]
+LETTERS[17:26]
+LETTERS[22:24]
